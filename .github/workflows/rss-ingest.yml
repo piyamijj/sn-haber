@@ -10,4 +10,5 @@ jobs:
       - name: Endpoint cagir
         env:
           CRON_SECRET: ${{ secrets.CRON_SECRET }}
-        run: curl -fsS -m 280 -H "Authorization: Bearer $CRON_SECRET" "https://sn-haber-five.vercel.app/api/cron/rss-ingest"
+        run: |
+          curl -fsS -m 280 -H "Authorization: Bearer $CRON_SECRET" "https://sn-haber-five.vercel.app/api/cron/rss-ingest"
