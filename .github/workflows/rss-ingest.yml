@@ -1,0 +1,13 @@
+name: Haber cekimi (15 dk)
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Endpoint cagir
+        env:
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: curl -fsS -m 280 -H "Authorization: Bearer $CRON_SECRET" "https://sn-haber-five.vercel.app/api/cron/rss-ingest"
