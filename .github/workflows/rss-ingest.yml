@@ -1,5 +1,5 @@
-name: Haber cekimi (15 dk)
-on:
+name: "Haber cekimi 15 dk"
+"on":
   schedule:
     - cron: '*/15 * * * *'
   workflow_dispatch:
