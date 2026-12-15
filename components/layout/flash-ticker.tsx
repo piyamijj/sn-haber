@@ -29,7 +29,7 @@ export function FlashTicker({ items, className }: FlashTickerProps) {
   const loopItems = [...items, ...items];
   // Süre saniye biriminde; öğe sayısına göre ölçeklenir ama çok kısa/uzun
   // olmaz. Önceki iki hız artırma turundan sonra toplamda ~%60 daha hızlı.
-  const durationSeconds = Math.max(8, items.length * 2.2);
+  const durationSeconds = Math.max(16, items.length * 4);
 
   return (
     <div
