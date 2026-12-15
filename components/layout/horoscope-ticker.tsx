@@ -52,7 +52,7 @@ export function HoroscopeTicker({ readings, className }: HoroscopeTickerProps) {
   // son dakika başlıklarından epey daha uzun (~180-220 karakter);
   // okuyucunun cümleyi bitirebilmesi için öğe başına yeterli süre
   // veriyoruz.
-  const durationSeconds = Math.max(35, readings.length * 9);
+  const durationSeconds = Math.max(60, readings.length * 16);
 
   return (
     <div
